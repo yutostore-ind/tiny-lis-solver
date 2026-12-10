@@ -1,6 +1,6 @@
 from bisect import*
 import os
-f=os.listdir('/input')[0]
+f=sorted(os.listdir('/input'))[0]
 d=map(int,open('/input/'+f).read().split())
 s=''
 for _ in' '*next(d):
